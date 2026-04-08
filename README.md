@@ -1,25 +1,33 @@
 # Elgg Social Network
 
-[![Website](https://img.shields.io/badge/Site%20Web-phpsources.net-007ACC?style=for-the-badge&logo=php&logoColor=white)](https://phpsources.net)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+<img src="https://github.com/PHP-Sources/.github/raw/main/logos/elgg.webp" width="48" height="48" alt="Elgg">
 
-**Elgg** – Moteur open source puissant pour créer des réseaux sociaux et communautés en ligne.
+**Elgg 6.3.4** – Moteur open source puissant pour créer des réseaux sociaux et communautés en ligne.
 
-### Fonctionnalités principales
-- Profils utilisateurs, groupes, blogs, activités
-- Système de plugins très riche
-- Notifications et flux d’activité
+### Points forts
+- Création de profils utilisateurs, groupes et blogs
+- Flux d’activité et notifications en temps réel
+- Système de plugins très riche et extensible
+- Gestion fine des droits d’accès
 - Hautement personnalisable
+- Idéal pour créer des communautés, intranets sociaux ou réseaux thématiques
 
-**Pour télécharger la version complète la plus récente (6.3.4) :**
+### 📥 Accès rapide aux fichiers
 
-👉 **[Télécharger Elgg 6.3.4 sur phpsources.net](https://phpsources.net/script/php/social-network/2031-20_elgg,6.3.4)**
+**Explorez rapidement les fichiers via notre explorateur :**
+
+👉 **[📂 Explorer Elgg 6.3.4](https://phpsources.net/x7g3p2.php?id=2031&name=elgg-6.3.4.zip)**
+
+**Et retrouvez la fiche complète, les mises à jour, le support et le téléchargement sur :**
+
+👉 **[Elgg Social Network sur phpsources.net](https://phpsources.net/script/php/social-network/2031-20_elgg,6.3.4)**
 
 ### Licence
 Distribué sous licence **MIT**.
 
-⭐ Star et fork si vous aimez ce moteur de réseau social !
+### ⭐ Contribution
+Si ce moteur de réseau social vous aide, n’hésitez pas à mettre une **star** ⭐ et à le **forker** !
 
 ---
 
-**Découvrez des centaines d’autres scripts PHP sur → [phpsources.net](https://phpsources.net)**
+**Découvrez des centaines d’autres scripts PHP open source sur → [phpsources.net](https://phpsources.net)**
